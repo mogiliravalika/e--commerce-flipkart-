@@ -1,0 +1,25 @@
+{
+    "document_title": "Flipkart AI Chatbot Knowledge Base",
+    "sections": [
+        {
+            "section_title": "Seller Policy",
+            "content": "\nFlipkart sellers must follow marketplace guidelines and policies.\n\nSellers should provide genuine and original products.\nFake, duplicate, or prohibited products are not allowed.\n\nAll sellers must maintain proper ratings and customer satisfaction.\nLate shipping and order cancellations may result in penalties.\n\nProduct listings should contain accurate descriptions, pricing,\nand product images.\n\nViolation of seller policies may lead to account suspension\nor permanent removal from the marketplace.\n"
+        },
+        {
+            "section_title": "Security Policy",
+            "content": "\nFlipkart follows strict security measures to protect customer data.\n\nUsers should keep their account passwords confidential.\n\nTwo-factor authentication helps improve account security.\n\nFlipkart never asks users to share OTPs or passwords.\n\nSuspicious login activity may temporarily block accounts\nfor safety purposes.\n\nSecure payment gateways are used to protect online transactions.\n"
+        },
+        {
+            "section_title": "Terms and Conditions",
+            "content": "\nUsers must agree to Flipkart terms and conditions before using services.\n\nCustomers should provide valid personal information during registration.\n\nAny misuse of the platform may result in account suspension.\n\nFlipkart reserves the right to modify policies at any time.\n\nUsers are responsible for maintaining account confidentiality.\n\nViolation of platform rules may lead to legal action.\n"
+        },
+        {
+            "section_title": "Advertisement and Promotion Policy",
+            "content": "\nAdvertisements on Flipkart must follow marketplace standards.\n\nPromotional content should not contain misleading information.\n\nSellers must ensure advertisements accurately represent products.\n\nOffensive, illegal, or prohibited promotional material is not allowed.\n\nDiscount offers should clearly mention terms and validity dates.\n\nFlipkart may remove advertisements violating company policies.\n"
+        },
+        {
+            "section_title": "Return and Refund Policy",
+            "content": "\nCustomers can request returns for eligible products within the return window.\n\nRefunds are processed after successful product verification.\n\nDamaged, defective, or wrong products may qualify for replacement.\n\nCertain categories may not support returns due to hygiene policies.\n\nRefunds are usually credited within a few business days.\n\nCustomers should keep invoices and original packaging for returns.\n"
+        }
+    ]
+}

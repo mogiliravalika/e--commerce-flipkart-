@@ -1,0 +1,77 @@
+[
+    {
+        "source_path": "document_title",
+        "chunk_id": 0,
+        "chunk_text": "Flipkart E-Commerce AI Chatbot Knowledge Base"
+    },
+    {
+        "source_path": "document_type",
+        "chunk_id": 0,
+        "chunk_text": "E-Commerce Policies and Product Catalog Dataset"
+    },
+    {
+        "source_path": "source",
+        "chunk_id": 0,
+        "chunk_text": "Flipkart Official Website"
+    },
+    {
+        "source_path": "language",
+        "chunk_id": 0,
+        "chunk_text": "English"
+    },
+    {
+        "source_path": "created_at",
+        "chunk_id": 0,
+        "chunk_text": "2026-05-24"
+    },
+    {
+        "source_path": "sections[0].section_id",
+        "chunk_id": 0,
+        "chunk_text": "SEC-001"
+    },
+    {
+        "source_path": "sections[0].section_title",
+        "chunk_id": 0,
+        "chunk_text": "Seller Policy"
+    },
+    {
+        "source_path": "sections[1].section_id",
+        "chunk_id": 0,
+        "chunk_text": "SEC-002"
+    },
+    {
+        "source_path": "sections[1].section_title",
+        "chunk_id": 0,
+        "chunk_text": "Security Policy"
+    },
+    {
+        "source_path": "sections[2].section_id",
+        "chunk_id": 0,
+        "chunk_text": "SEC-003"
+    },
+    {
+        "source_path": "sections[2].section_title",
+        "chunk_id": 0,
+        "chunk_text": "Terms and Conditions"
+    },
+    {
+        "source_path": "sections[3].section_id",
+        "chunk_id": 0,
+        "chunk_text": "SEC-004"
+    },
+    {
+        "source_path": "sections[3].section_title",
+        "chunk_id": 0,
+        "chunk_text": "Advertisement and Promotion Policy"
+    },
+    {
+        "source_path": "sections[4].section_id",
+        "chunk_id": 0,
+        "chunk_text": "SEC-005"
+    },
+    {
+        "source_path": "sections[4].section_title",
+        "chunk_id": 0,
+        "chunk_text": "Product Catalog for AI Chatbot"
+    }
+]

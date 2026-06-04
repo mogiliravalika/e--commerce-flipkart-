@@ -1,0 +1,29 @@
+{
+  "document_title": "Flipkart E-Commerce AI Chatbot Knowledge Base",
+  "document_type": "E-Commerce Policies and Product Catalog Dataset",
+  "source": "Flipkart Official Website",
+  "language": "English",
+  "created_at": "2026-05-24",
+  "sections": [
+    {
+      "section_id": "SEC-001",
+      "section_title": "Seller Policy"
+    },
+    {
+      "section_id": "SEC-002",
+      "section_title": "Security Policy"
+    },
+    {
+      "section_id": "SEC-003",
+      "section_title": "Terms and Conditions"
+    },
+    {
+      "section_id": "SEC-004",
+      "section_title": "Advertisement and Promotion Policy"
+    },
+    {
+      "section_id": "SEC-005",
+      "section_title": "Product Catalog for AI Chatbot"
+    }
+  ]
+}
